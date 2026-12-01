@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "text": "My kitchen sink is leaking and I need a plumber today",
+    "groundTruthWorkerIds": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Fan is not working and I need an electrician today",
+    "groundTruthWorkerIds": [
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Bathroom tap has a pipe leak",
+    "groundTruthWorkerIds": [
+      1
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Ceiling fan stopped working",
+    "groundTruthWorkerIds": [
+      2
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+request_id,request,ground_truth_worker_ids
+1,"My kitchen sink is leaking and I need a plumber today",1
+2,"Fan is not working and there is a wiring issue",2
+3,"Bathroom tap has a pipe leak",1
+4,"Ceiling fan stopped suddenly",2
